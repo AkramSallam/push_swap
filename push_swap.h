@@ -19,4 +19,38 @@ typedef struct s_stack
 	int size;
 } t_stack;
 
+typedef enum e_op
+{
+	SA,
+	SB,
+	SS,
+	PA,
+	PB,
+	RA,
+	RB,
+	RR,
+	RRA,
+	RRB,
+	RRR,
+	OP_COUNT
+}	t_op;
+
+typedef enum e_strategy
+{
+	ADAPTIVE,
+	SIMPLE,
+	MEDIUM,
+	COMPLEX
+}	t_strategy;
+
+typedef struct s_context
+{
+	t_stack		a;
+	t_stack		b;
+	int			counts[OP_COUNT];
+	t_strategy	strategy;
+	int			bench;
+	double		disorder;
+}	t_context;
+
 #endif
