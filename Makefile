@@ -12,7 +12,7 @@ all : $(NAME)
 $(NAME) : $(OBJ) $(LIBFT)
 	$(CC) $(CFLAGS) $(OBJ) $(LIBFT) -o $(NAME)
 
-$(LIBFT)
+$(LIBFT): 
 	make -C libft
 
 %.o : %.C
