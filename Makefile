@@ -16,13 +16,13 @@ $(LIBFT):
 	make -C libft
 
 %.o : %.C
-	$(CC.) $(CFLAGS) -c $< -o $@
+	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
 	rm -f $(OBJ)
 	make -C libft clean
 
-fclean:
+fclean: clean
 	rm -f $(NAME)
 	make -C libft fclean
 
