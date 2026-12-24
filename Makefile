@@ -1,9 +1,9 @@
 NAME = push_swap
 CC = cc
-CFLAGS = -Wall -Wextra -Werror
+CFLAGS = -Wall -Wextra -Werror -I . -I libft
 LIBFT = libft/libft.a
 
-SRC = 
+SRC = src/main.c
 
 OBJ = $(SRC:.c=.o)
 
@@ -15,7 +15,7 @@ $(NAME) : $(OBJ) $(LIBFT)
 $(LIBFT): 
 	make -C libft
 
-%.o : %.C
+%.o : %.c
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
