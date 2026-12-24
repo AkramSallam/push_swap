@@ -4,6 +4,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 # include <limits.h>
+#include <stdio.h>
 #include "libft/libft.h"
 
 typedef struct s_element 
@@ -59,6 +60,6 @@ int isValid(char *str);
 int to_int(char *str, int *num);
 t_element	*newElement(int value);
 void addBottom(t_stack *s, t_element *e);
-
+void freeStack(t_stack *s);
 
 #endif

@@ -28,3 +28,17 @@ void addBottom(t_stack *s, t_element *e)
 	s->bottom = e;
 	s->size++;
 }
+
+void freeStack(t_stack *s)
+{
+	t_element	*tmp;
+	
+	while (s->top)
+	{
+		tmp = s->top->next;
+		free(s->top);
+		s->top = tmp;
+	}
+	s->bottom = NULL;
+	s->size = 0;
+}
