@@ -1,0 +1,30 @@
+#include "push_swap.h"
+
+t_element	*newElement(int value)
+{
+	t_element	*e;
+
+	e = malloc(sizeof(t_element));
+	if (!e)
+		return (NULL);
+	e->value = value;
+	e->index = 0;
+	e->next = NULL;
+	e->prev = NULL;
+	return (e);
+}
+
+void addBottom(t_stack *s, t_element *e)
+{
+	if (!s->top)
+	{
+		s->top = e;
+	}
+	else
+	{
+		s->bottom->next = e;
+		e->prev = s->bottom;
+	}
+	bottom = e;
+	s->size++;
+}

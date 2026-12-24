@@ -17,6 +17,7 @@ typedef struct s_element
 typedef struct s_stack
 {
 	t_element *top;
+	t_element *bottom;
 	int size;
 } t_stack;
 
@@ -56,6 +57,8 @@ typedef struct s_context
 
 int isValid(char *str);
 int to_int(char *str, int *num);
+t_element	*newElement(int value);
+void addBottom(t_stack *s, t_element *e);
 
 
 #endif
