@@ -5,9 +5,13 @@ int isValid(char *str)
 	int i;
 
 	i = 0;
+	if (str[i] == '-' || str[i] == '+')
+		i++;
+	if (!ft_isdigit(str[i]))
+			return (0);
 	while (str[i])
 	{
-		if (!ft_isdigit(str[i]) && str[i] != '-' && str[i] != '+')
+		if (!ft_isdigit(str[i]))
 			return (0);
 		i++;
 	}
@@ -17,7 +21,7 @@ int isValid(char *str)
 int to_int(char *str, int *num)
 {
 	int sign;
-	long resutl;
+	long long result;
 
 	sign = 1;
 	result = 0;

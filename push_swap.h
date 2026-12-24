@@ -3,6 +3,7 @@
 
 #include <stdlib.h>
 #include <unistd.h>
+# include <limits.h>
 #include "libft/libft.h"
 
 typedef struct s_element 
@@ -52,5 +53,9 @@ typedef struct s_context
 	int			bench;
 	double		disorder;
 }	t_context;
+
+int isValid(char *str);
+int to_int(char *str, int *num);
+
 
 #endif
