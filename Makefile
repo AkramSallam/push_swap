@@ -3,7 +3,7 @@ CC = cc
 CFLAGS = -Wall -Wextra -Werror -I . -I libft
 LIBFT = libft/libft.a
 
-SRC = src/main.c
+SRC = src/main.c src/parse/validate.c
 
 OBJ = $(SRC:.c=.o)
 
@@ -13,18 +13,18 @@ $(NAME) : $(OBJ) $(LIBFT)
 	$(CC) $(CFLAGS) $(OBJ) $(LIBFT) -o $(NAME)
 
 $(LIBFT): 
-	make -C libft
+	$(MAKE) -C libft
 
 %.o : %.c
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:
 	rm -f $(OBJ)
-	make -C libft clean
+	$(MAKE) -C libft clean
 
 fclean: clean
 	rm -f $(NAME)
-	make -C libft fclean
+	$(MAKE) -C libft fclean
 
 re: fclean all
 
