@@ -32,7 +32,7 @@ int main(int argc, char **argv)
 	}
 	// this part is only for testing
 	e = ctx.a.top;
-	while (ctx.a.top != NULL)
+	while (e)
 	{
 		printf("%d\n", e->value);
 		e = e->next;
