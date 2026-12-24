@@ -3,7 +3,8 @@ CC = cc
 CFLAGS = -Wall -Wextra -Werror -I . -I libft
 LIBFT = libft/libft.a
 
-SRC = src/main.c src/parse/validate.c
+SRC = src/main.c src/parse/validate.c \
+src/stack/storeInStack.c
 
 OBJ = $(SRC:.c=.o)
 

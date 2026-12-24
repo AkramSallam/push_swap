@@ -25,6 +25,6 @@ void addBottom(t_stack *s, t_element *e)
 		s->bottom->next = e;
 		e->prev = s->bottom;
 	}
-	bottom = e;
+	s->bottom = e;
 	s->size++;
 }
