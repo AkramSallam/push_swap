@@ -12,7 +12,7 @@ int main(int argc, char **argv)
 	ft_bzero(&ctx, sizeof(ctx)); // initialize the context structure to zero
 	while (i < argc)
 	{
-		if (!addNum(&ctx, argv[i]))
+		if (!parseArg(&ctx, argv[i]))
 		{
 			write(2, "Error\n", 6);
 			freeStack(&ctx.a);
