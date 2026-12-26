@@ -41,3 +41,17 @@ int to_int(char *str, int *num)
 	*num = result * sign;
 	return (1);
 }
+
+int checkDup(t_stack *s, int value)
+{
+	t_element *curr;
+
+	curr = s->top;
+	while (curr)
+	{
+		if (curr->value == value)
+			return (1);
+		curr = curr->next;
+	}
+	return (0);
+}

@@ -19,6 +19,12 @@ int main(int argc, char **argv)
 			freeStack(&ctx.a);
 			return (1);
 		}
+		if (checkDup(&ctx.a, n))
+		{
+			write(2, "Error\n", 6);
+			freeStack(&ctx.a);
+			return (1);
+		}
 		// fill in stack A 
 		e = newElement(n);
 		if (!e)

@@ -61,5 +61,7 @@ int to_int(char *str, int *num);
 t_element	*newElement(int value);
 void addBottom(t_stack *s, t_element *e);
 void freeStack(t_stack *s);
+int checkDup(t_stack *s, int value);
+
 
 #endif
