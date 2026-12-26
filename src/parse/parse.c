@@ -2,6 +2,7 @@
 
 int addNum(t_context *ctx, char *str)
 {
+	t_element *e;
 	int n;
 
 	if (!isValid(str) || !to_int(str, &n))
@@ -16,8 +17,9 @@ int addNum(t_context *ctx, char *str)
 		freeStack(&ctx->a);
 		return (0);
 	}
-	if (*str == NULL)
+	e = newElement(n);
+	if (!e)
 		return (0);
-	addBottom(&ctx->a, newElement(n));
+	addBottom(&ctx->a, e);
 	return (1);
 }

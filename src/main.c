@@ -2,7 +2,6 @@
 
 int main(int argc, char **argv)
 {
-	int n;
 	int i;
 	t_context ctx;
 	t_element *e;
@@ -14,7 +13,11 @@ int main(int argc, char **argv)
 	while (i < argc)
 	{
 		if (!addNum(&ctx, argv[i]))
+		{
+			write(2, "Error\n", 6);
+			freeStack(&ctx.a);
 			return (1);
+		}
 		i++;
 	}
 	// this part is only for testing
