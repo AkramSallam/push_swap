@@ -37,6 +37,11 @@ int parseArg(t_context *ctx, char *arg)
 	nums = ft_split(arg, ' ');
 	if (!nums)
 		return (0);
+	if (!nums[0])
+	{
+		freeNums(nums);
+		return (0);
+	}
 	i = 0;
 	while(nums[i])
 	{

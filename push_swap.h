@@ -63,5 +63,6 @@ void addBottom(t_stack *s, t_element *e);
 void freeStack(t_stack *s);
 int checkDup(t_stack *s, int value);
 int addNum(t_context *ctx, char *str);
+int parseArg(t_context *ctx, char *arg);
 
 #endif
