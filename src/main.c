@@ -12,7 +12,7 @@ int main(int argc, char **argv)
 	ft_bzero(&ctx, sizeof(ctx)); // initialize the context structure to zero
 	while (i < argc)
 	{
-		if (!parseArg(&ctx, argv[i]))
+		if (!parseFlag(&ctx, argv[i]) && !parseArg(&ctx, argv[i]))
 		{
 			write(2, "Error\n", 6);
 			freeStack(&ctx.a);
@@ -27,6 +27,7 @@ int main(int argc, char **argv)
 		printf("%d\n", e->value);
 		e = e->next;
 	}
+	printf("strategy: %d, bench: %d\n", ctx.strategy, ctx.bench);
 	freeStack(&ctx.a);
 	return 0;
 }

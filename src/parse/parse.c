@@ -70,4 +70,5 @@ int parseFlag(t_context *ctx, char *arg)
 		ctx->bench = 1;
 	else
 		return (0);
+	return (1);
 }
