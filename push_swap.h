@@ -68,5 +68,10 @@ int parseFlag(t_context *ctx, char *arg);
 void swap(t_stack *s);
 void push(t_stack *from, t_stack *to);
 void rotate(t_stack *s);
+void reverse(t_stack *s);
+void record(t_context *ctx, t_op op, char *name);
+void sa(t_context *ctx);
+void sb(t_context *ctx);
+void ss(t_context *ctx);
 
 #endif
