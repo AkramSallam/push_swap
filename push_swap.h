@@ -81,5 +81,6 @@ void rr(t_context *ctx);
 void rra(t_context *ctx);
 void rrb(t_context *ctx);
 void rrr(t_context *ctx);
+double calcDisorder(t_stack *s);
 
 #endif

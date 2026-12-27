@@ -6,7 +6,7 @@ LIBFT = libft/libft.a
 SRC = src/main.c src/parse/validate.c \
 src/stack/storeInStack.c src/parse/parse.c \
 src/moves/swap.c src/moves/push.c src/moves/rotate.c \
-src/moves/reverse.c src/moves/record.c 
+src/moves/reverse.c src/moves/record.c  src/stack/disorder.c
 
 OBJ = $(SRC:.c=.o)
 
