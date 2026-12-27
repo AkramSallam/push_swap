@@ -73,5 +73,13 @@ void record(t_context *ctx, t_op op, char *name);
 void sa(t_context *ctx);
 void sb(t_context *ctx);
 void ss(t_context *ctx);
+void pa(t_context *ctx);
+void pb(t_context *ctx);
+void ra(t_context *ctx);
+void rb(t_context *ctx);
+void rr(t_context *ctx);
+void rra(t_context *ctx);
+void rrb(t_context *ctx);
+void rrr(t_context *ctx);
 
 #endif

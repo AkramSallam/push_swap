@@ -16,3 +16,22 @@ void reverse(t_stack *s)
 	s->top = e;
 	s->size++;
 }
+
+void rra(t_context *ctx)
+{
+	reverse(&ctx->a);
+	record(ctx, RRA, "rra");
+}
+
+void rrb(t_context *ctx)
+{
+	reverse(&ctx->b);
+	record(ctx, RRB, "rrb");
+}
+
+void rrr(t_context *ctx)
+{
+	reverse(&ctx->a);
+	reverse(&ctx->b);
+	record(ctx, RRR, "rrr");
+}

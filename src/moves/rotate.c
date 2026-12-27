@@ -13,3 +13,22 @@ void rotate(t_stack *s)
 	e->next = NULL;
 	addBottom(s, e);
 }
+
+void ra(t_context *ctx)
+{
+	rotate(&ctx->a);
+	record(ctx, RA, "ra");
+}
+
+void rb(t_context *ctx)
+{
+	rotate(&ctx->b);
+	record(ctx, RB, "rb");
+}
+
+void rr(t_context *ctx)
+{
+	rotate(&ctx->a);
+	rotate(&ctx->b);
+	record(ctx, RR, "rr");
+}

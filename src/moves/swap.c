@@ -17,3 +17,22 @@ void swap(t_stack *s)
 	first->index = second->index;
 	second->index = tmp;
 }
+
+void sa(t_context *ctx)
+{
+	swap(&ctx->a);
+	record(ctx, SA, "sa");
+}
+
+void sb(t_context *ctx)
+{
+	swap(&ctx->b);
+	record(ctx, SB, "sb");
+}
+
+void ss(t_context *ctx)
+{
+	swap(&ctx->a);
+	swap(&ctx->b);
+	record(ctx, SS, "ss");
+}
