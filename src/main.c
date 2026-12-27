@@ -29,5 +29,6 @@ int main(int argc, char **argv)
 	}
 	printf("strategy: %d, bench: %d\n", ctx.strategy, ctx.bench);
 	freeStack(&ctx.a);
+	freeStack(&ctx.b);
 	return 0;
 }
