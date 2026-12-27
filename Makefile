@@ -4,7 +4,8 @@ CFLAGS = -Wall -Wextra -Werror -I . -I libft
 LIBFT = libft/libft.a
 
 SRC = src/main.c src/parse/validate.c \
-src/stack/storeInStack.c src/parse/parse.c
+src/stack/storeInStack.c src/parse/parse.c \
+src/moves/swap.c
 
 OBJ = $(SRC:.c=.o)
 
